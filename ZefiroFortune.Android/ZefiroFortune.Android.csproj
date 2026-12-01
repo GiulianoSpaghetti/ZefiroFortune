@@ -14,7 +14,6 @@
 
     <PropertyGroup Condition="'$(Configuration)' == 'Release'">
         <AndroidLinkMode>SdkOnly</AndroidLinkMode>
-        <RunAOTCompilation>true</RunAOTCompilation>
         <AndroidEnableLLVM>true</AndroidEnableLLVM>
         <InvariantGlobalization>true</InvariantGlobalization>
     </PropertyGroup>
