@@ -1,6 +1,9 @@
 Il primo vero fortune teller italiano copiato nel framework zafiro.
 La particolarità di questo framework  che ammette solo l'MVUX, quindi è stato un pratico esercizio di sviluppo: a me non è costato niente, ma serve come esempio per studiarsi la programmazione con zafiro.
 
+# Come ottenere l'app sempre aggiornata tra una ricompilazione e l'altra
+https://www.youtube.com/watch?v=-h6lYc9GolA
+
 
 # Come ottenere
 ## Per android
